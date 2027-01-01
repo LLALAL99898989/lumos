@@ -10,23 +10,23 @@
 </p>
 
 <p align="center">
-  <a href="https://hgd-dev.github.io/lumos/"><strong>Launch LUMOS</strong></a>
+  <a href="https://llalal99898989.github.io/lumos/"><strong>Launch LUMOS</strong></a>
   ·
-  <a href="https://hgd-dev.github.io/lumos/unified.html">Unified</a>
+  <a href="https://llalal99898989.github.io/lumos/unified.html">Unified</a>
   ·
-  <a href="https://hgd-dev.github.io/lumos/lumos-lab.html">LUMOSLab</a>
+  <a href="https://llalal99898989.github.io/lumos/lumos-lab.html">LUMOSLab</a>
   ·
-  <a href="https://hgd-dev.github.io/lumos/about.html">About Us</a>
+  <a href="https://llalal99898989.github.io/lumos/about.html">About Us</a>
   ·
-  <a href="https://hgd-dev.github.io/lumos/research.html">Research</a>
+  <a href="https://llalal99898989.github.io/lumos/research.html">Research</a>
   ·
   <a href="MODEL_SPECIFICATION.md">Model specification</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/hgd-dev/lumos/actions/workflows/deploy-pages.yml"><img alt="GitHub Pages deployment" src="https://github.com/hgd-dev/lumos/actions/workflows/deploy-pages.yml/badge.svg"></a>
+  <a href="https://github.com/LLALAL99898989/lumos/actions/workflows/deploy-pages.yml"><img alt="GitHub Pages deployment" src="https://github.com/LLALAL99898989/lumos/actions/workflows/deploy-pages.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-bdfc6b"></a>
-  <a href="https://github.com/hgd-dev/lumos/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/hgd-dev/lumos?display_name=tag&sort=semver"></a>
+  <a href="https://github.com/LLALAL99898989/lumos/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/LLALAL99898989/lumos?display_name=tag&sort=semver"></a>
   <img alt="Static browser application" src="https://img.shields.io/badge/platform-static%20web-89ddff">
 </p>
 
@@ -203,7 +203,7 @@ Every push to `main`:
 
 In repository settings, choose **Settings → Pages → Source → GitHub Actions** once. The public site is then deployed at:
 
-**https://hgd-dev.github.io/lumos/**
+**https://llalal99898989.github.io/lumos/**
 
 The workflow can also be launched manually from the repository's **Actions** tab.
 
@@ -247,9 +247,9 @@ docs/                           methodology, operations, governance, and limitat
 - **Email:** [Lumosystem.team@gmail.com](mailto:Lumosystem.team@gmail.com)
 - **Instagram:** [@lumos_optimization](https://www.instagram.com/lumos_optimization/)
 - **LinkedIn:** [LUMOS Team](https://www.linkedin.com/in/lumos-team-7786b2425/)
-- **GitHub:** [hgd-dev/lumos](https://github.com/hgd-dev/lumos)
+- **GitHub:** [LLALAL99898989/lumos](https://github.com/LLALAL99898989/lumos)
 
-Bug reports and feature requests can be submitted through [GitHub Issues](https://github.com/hgd-dev/lumos/issues). A structured feedback-form link will be added before the conference and outreach release.
+Bug reports and feature requests can be submitted through [GitHub Issues](https://github.com/LLALAL99898989/lumos/issues). A structured feedback-form link will be added before the conference and outreach release.
 
 
 **The LUMOS Team**
