@@ -3104,3 +3104,10 @@ body.header-collapsed .header-collapse-toggle,
   from { opacity: 0; transform: translate(-50%, -4px) scale(.985); }
   to { opacity: 1; transform: translate(-50%, 0) scale(1); }
 }
+
+/* Keep the detailed creator credit on About and in the documentation. */
+.site-footer .footer-credit > span:first-child,
+.spiral-footer > p > span:first-child,
+.home-3d-footer > p > span:first-child {
+  display: none;
+}
